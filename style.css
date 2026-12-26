@@ -431,3 +431,76 @@ footer {
   font-weight: 800;
 }
 
+/* CELEBRANDO NUESTRO PRIMER MES */
+.primer-mes {
+  width: 100%;
+  max-width: 500px;
+  margin: 55px auto 35px;
+  padding: 15px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.marco-primer-mes {
+  background: #FFFDF5;
+  border: 3px solid #C7F464;
+  border-radius: 25px;
+  padding: 30px 22px;
+  box-shadow: 0 10px 30px #9DBD5B44;
+  color: #6A453A;
+  line-height: 1.9;
+}
+
+.corazones-mes {
+  font-size: 25px;
+  margin: 10px 0;
+}
+
+.marco-primer-mes h2 {
+  font-family: 'Pacifico', cursive;
+  color: #D52E35;
+  font-size: 27px;
+  margin: 15px 0 5px;
+}
+
+.fecha-mes {
+  color: #52743B;
+  font-weight: 800;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.imagen-mes {
+  font-size: 45px;
+  margin: 20px 0;
+  padding: 15px;
+  background: #E9F8B9;
+  border-radius: 18px;
+}
+
+.marco-primer-mes h3 {
+  font-family: 'Pacifico', cursive;
+  color: #D52E35;
+  font-size: 22px;
+  margin: 20px 0 12px;
+}
+
+.marco-primer-mes p {
+  font-size: 14px;
+  margin: 18px 0;
+}
+
+.marco-primer-mes .frase-final-mes {
+  color: #D52E35;
+  font-weight: 800;
+  font-size: 16px;
+  margin-top: 28px;
+}
+
+.marco-primer-mes .te-amo-mes {
+  font-size: 30px;
+  margin-top: 20px;
+}
+
+
