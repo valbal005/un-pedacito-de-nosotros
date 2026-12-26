@@ -366,3 +366,6 @@ footer {
   border-radius: 12px;
   display: block;
 }
+.recuerdo:nth-child(4) .foto-recuerdo {
+  object-position: center 70%;
+}
