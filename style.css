@@ -374,3 +374,60 @@ footer {
   object-fit: cover;
   object-position: center top;
 }
+
+/* NUESTRA BANDA SONORA */
+.musica {
+  width: 100%;
+  max-width: 500px;
+  margin: 50px auto 35px;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.musica h2 {
+  font-family: 'Pacifico', cursive;
+  color: #D52E35;
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.texto-musica {
+  color: #52743B;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.cancion {
+  background: #FFFDF5;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 18px;
+  border: 2px solid #C7F464;
+  box-shadow: 0 6px 18px #9DBD5B33;
+}
+
+.cancion h3 {
+  color: #D52E35;
+  font-size: 17px;
+  margin: 5px 0;
+}
+
+.cancion p {
+  color: #52743B;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.cancion a {
+  display: inline-block;
+  background: #E52E36;
+  color: white;
+  text-decoration: none;
+  padding: 12px 18px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
