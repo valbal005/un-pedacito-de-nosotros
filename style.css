@@ -368,7 +368,9 @@ footer {
 }
 
 .recuerdo:nth-child(4) .foto-recuerdo {
+  width: 90%;
+  margin: 0 auto;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   object-position: center top;
 }
-
