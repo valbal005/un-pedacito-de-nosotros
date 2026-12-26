@@ -431,6 +431,7 @@ footer {
   font-weight: 800;
 }
 
+
 /* CELEBRANDO NUESTRO PRIMER MES */
 .primer-mes {
   width: 100%;
@@ -443,64 +444,98 @@ footer {
 }
 
 .marco-primer-mes {
-  background: #FFFDF5;
-  border: 3px solid #C7F464;
-  border-radius: 25px;
-  padding: 30px 22px;
-  box-shadow: 0 10px 30px #9DBD5B44;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at top left, #fff8e9 0%, transparent 55%),
+    linear-gradient(145deg, #FFFDF5, #FFF5E9);
+  border: 2px solid #D9B78B;
+  outline: 1px solid #C7F464;
+  outline-offset: -9px;
+  border-radius: 8px;
+  padding: 42px 25px;
+  box-shadow:
+    0 12px 28px #6A453A22,
+    inset 0 0 35px #D9B78B22;
   color: #6A453A;
   line-height: 1.9;
 }
 
-.corazones-mes {
+/* Detalles decorativos de la carta */
+.marco-primer-mes::before,
+.marco-primer-mes::after {
+  position: absolute;
+  color: #D52E35;
   font-size: 25px;
-  margin: 10px 0;
+  opacity: 0.8;
+}
+
+.marco-primer-mes::before {
+  content: "❀";
+  top: 15px;
+  left: 18px;
+}
+
+.marco-primer-mes::after {
+  content: "❀";
+  bottom: 15px;
+  right: 18px;
+}
+
+.corazones-mes {
+  font-size: 23px;
+  margin: 12px 0;
+  color: #D52E35;
+  letter-spacing: 5px;
 }
 
 .marco-primer-mes h2 {
   font-family: 'Pacifico', cursive;
   color: #D52E35;
-  font-size: 27px;
-  margin: 15px 0 5px;
+  font-size: 28px;
+  margin: 18px 0 5px;
+  text-shadow: 1px 2px 2px #D52E3522;
 }
 
 .fecha-mes {
   color: #52743B;
-  font-weight: 800;
-  font-size: 15px;
-  margin-bottom: 20px;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin: 12px 0 22px;
 }
 
 .imagen-mes {
-  font-size: 45px;
-  margin: 20px 0;
-  padding: 15px;
-  background: #E9F8B9;
-  border-radius: 18px;
+  font-size: 43px;
+  margin: 22px 0;
+  padding: 17px;
+  background: #F8E8D9;
+  border: 1px dashed #D9B78B;
+  border-radius: 5px;
 }
 
 .marco-primer-mes h3 {
   font-family: 'Pacifico', cursive;
   color: #D52E35;
   font-size: 22px;
-  margin: 20px 0 12px;
+  margin: 24px 0 12px;
 }
 
 .marco-primer-mes p {
+  font-family: Georgia, serif;
   font-size: 14px;
-  margin: 18px 0;
-}
-
-.marco-primer-mes .frase-final-mes {
-  color: #D52E35;
-  font-weight: 800;
-  font-size: 16px;
-  margin-top: 28px;
+  line-height: 2;
+  text-align: left;
+  margin: 19px 0;
+  color: #705347;
 }
 
 .marco-primer-mes .te-amo-mes {
-  font-size: 30px;
-  margin-top: 20px;
+  font-family: 'Pacifico', cursive;
+  color: #D52E35;
+  font-size: 31px;
+  text-align: center;
+  margin-top: 25px;
 }
-
-
