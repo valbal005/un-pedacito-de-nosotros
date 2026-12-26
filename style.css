@@ -368,10 +368,7 @@ footer {
 }
 
 .recuerdo:nth-child(4) .foto-recuerdo {
-  object-fit: cover !important;
-  object-position: center 0% !important;
-  transform: scale(1.2);
-  transform-origin: center top;
-}
+  object-fit: cover;
+  object-position: center top;
 }
 
